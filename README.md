@@ -1,47 +1,28 @@
+## 👨‍💻 About Me
 
-# Hi, I'm Suyash Wagh 👋
+Hi! I'm **Suyash Wagh**, a final-year Computer Science and Engineering student at Jawaharlal Nehru Engineering College, MGM University, graduating in 2027.
 
-### Full Stack Developer | B.Tech Computer Science Student
+I'm an aspiring Software Developer interested in building practical, scalable and user-focused applications. I enjoy exploring how software works behind the scenes, solving technical problems, and turning ideas into functional applications.
 
-I'm a Computer Science student passionate about building
-web applications and solving real-world problems.
+My primary interests include **Full Stack Development, Backend Engineering, Database Management, and Software Development**.
 
-- 💻 Working with React, Next.js, Node.js and PostgreSQL
-- 🌱 Improving my Full Stack Development skills
-- 🔍 Interested in Backend Engineering and Software Development
-- 🎯 Looking for Full Stack Developer Internship opportunities
+### 💡 What I Do
 
-## 🛠️ Tech Stack
+- 🌐 Develop responsive web applications using React.js, JavaScript, HTML, CSS and Tailwind CSS.
+- ⚙️ Build backend services and REST APIs using Node.js and Express.js.
+- 🗄️ Work with SQL and relational databases, including query writing, joins, subqueries and database concepts.
+- 📊 Explore API monitoring, system health tracking, response-time analysis and troubleshooting.
+- 🧩 Practice Data Structures and Algorithms to strengthen problem-solving and programming fundamentals.
+- 🤖 Explore AI-powered applications and ways to integrate intelligent features into web platforms.
 
-### Languages
-C | C++ | Python | JavaScript | SQL
+### 🎯 Currently Focusing On
 
-### Frontend
-HTML | CSS | React.js | Next.js | Tailwind CSS
+- Strengthening Full Stack Development fundamentals.
+- Improving backend architecture and API development.
+- Learning database optimization and efficient SQL querying.
+- Building projects with practical real-world applications.
+- Improving problem-solving through consistent DSA practice.
 
-### Backend
-Node.js | Express.js | REST APIs
+### 🚀 My Goal
 
-### Database
-PostgreSQL | MySQL
-
-### Tools
-Git | GitHub | VS Code | Postman
-
-## 🚀 Featured Projects
-
-### API Monitoring Platform
-A platform for monitoring API availability and response times.
-
-**Tech:** React, Node.js, Express.js, PostgreSQL
-
-### Smart Urban Gardening Assistant
-A web application providing plant recommendations and
-urban gardening assistance.
-
-**Tech:** Next.js, React, Tailwind CSS
-
-## 🤝 Connect With Me
-
-- LinkedIn: [Suyash Wagh](https://www.linkedin.com/in/suyash-wagh-3321a0314/)
-- GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+My goal is to become a skilled Software Engineer who can independently design, develop, debug and maintain reliable software applications while continuously learning new technologies and engineering practices.
